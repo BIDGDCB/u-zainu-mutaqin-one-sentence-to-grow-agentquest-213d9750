@@ -1,4 +1,11 @@
-"""Entry for u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750: writes the judged text to /output/entry.txt."""
+"""Entry for u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.
+
+One growth sentence for AgentQuest, written to /output/entry.txt. The
+mechanic: daily check-ins advance a 7-day streak, each day minting a
+tradeable badge fragment and day seven completing a limited badge — so
+retention, collection, and a sellable/showable reward all ride on an
+action users already take. The assert enforces the 240-character limit.
+"""
 import os
 
 ENTRY = 'Make each daily check-in advance a 7-day streak that mints a tradeable badge fragment, with day seven completing a limited badge—so returning daily visibly builds toward a mint users can show off or sell.'
